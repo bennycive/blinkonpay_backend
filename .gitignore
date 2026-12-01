@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Secrets: never push these
+.env
+.env.*
+*.env
+!.env.example
+*.pem
+*.key
+.devdata/
+
+# Logs and test output
+*.log
+coverage/
